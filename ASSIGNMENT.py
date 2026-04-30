@@ -2,6 +2,7 @@ last_two_1 = id1 % 100   # last two digits
 last_two_2 = id2 % 100   # last two digits
 unique_value = (last_two_1 + last_two_2) % 10
 print("Unique Value generated:", unique_value)
+<<<<<<< Updated upstream
 # Step 2: Collect student names
 students = []
 while True:
@@ -12,3 +13,9 @@ while True:
         print(" Warning: Blank name entered, skipping...")
         continue
     students.append(name)
+=======
+# Step 3: Show student names
+print("\n--- Student List ---")
+for s in students:
+    print(s)
+>>>>>>> Stashed changes
