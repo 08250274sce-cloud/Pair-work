@@ -2,3 +2,13 @@ last_two_1 = id1 % 100   # last two digits
 last_two_2 = id2 % 100   # last two digits
 unique_value = (last_two_1 + last_two_2) % 10
 print("Unique Value generated:", unique_value)
+# Step 2: Collect student names
+students = []
+while True:
+    name = input("Enter student name (or type 'exit' to finish): ").strip()
+    if name.lower() == "exit":
+        break
+    if name == "":
+        print(" Warning: Blank name entered, skipping...")
+        continue
+    students.append(name)
