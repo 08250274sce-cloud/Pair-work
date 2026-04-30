@@ -27,6 +27,7 @@ for s in students:
     print("\nNow conducting quiz for:", s)
     score = 0
 >>>>>>> Stashed changes
+<<<<<<< Updated upstream
 =======
 # Question 1
     q1 = int(input(f"Q1: What is {unique_value} + 2? "))
@@ -65,4 +66,13 @@ for s in students:
         print("Eligible for Certificate")
     else:
         print(" Not Eligible for Certificate")
+>>>>>>> Stashed changes
+=======
+ # Step 6: Print stars pattern
+    print("\n--- Performance Stars ---")
+    if score > 0:
+        for i in range(1, score + 1):
+            print("* " * i)
+    else:
+        print("(No stars)")
 >>>>>>> Stashed changes
