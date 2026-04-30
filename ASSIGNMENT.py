@@ -20,9 +20,49 @@ print("\n--- Student List ---")
 for s in students:
     print(s)
 >>>>>>> Stashed changes
+<<<<<<< Updated upstream
 =======
     # Step 4: Quiz for each student
 for s in students:
     print("\nNow conducting quiz for:", s)
     score = 0
+>>>>>>> Stashed changes
+=======
+# Question 1
+    q1 = int(input(f"Q1: What is {unique_value} + 2? "))
+    if q1 == unique_value + 2:
+        score += 1
+
+    # Question 2
+    q2 = int(input(f"Q2: What is {unique_value} × 3? "))
+    if q2 == unique_value * 3:
+        score += 1
+
+    # Question 3
+    q3 = int(input(f"Q3: What is {unique_value} + 5? "))
+    if q3 == unique_value + 5:
+        score += 1
+
+    # Step 5: Performance check
+    if score == 0 or s.strip() == "":
+        print("⚠️ Warning: Score is 0 or name is empty, skipping processing...")
+        continue
+
+    print(s, "scored:", score)
+
+    # Performance level
+    if score == 3:
+        print("Performance Level: Excellent")
+    elif score == 2:
+        print("Performance Level: Good")
+    elif score == 1:
+        print("Performance Level: Needs Improvement")
+    else:
+        print("Performance Level: Poor")
+
+    # Certificate eligibility
+    if score >= 2:
+        print("Eligible for Certificate")
+    else:
+        print(" Not Eligible for Certificate")
 >>>>>>> Stashed changes
