@@ -1,8 +1,10 @@
-last_two_1 = id1 % 100   # last two digits
+# Step 1: Ask for student IDs
+id1 = int(input("Enter first student ID: "))
+id2 = int(input("Enter second student ID: "))
+last_two_1 = id1% 100   # last two digits
 last_two_2 = id2 % 100   # last two digits
 unique_value = (last_two_1 + last_two_2) % 10
 print("Unique Value generated:", unique_value)
-<<<<<<< Updated upstream
 # Step 2: Collect student names
 students = []
 while True:
@@ -13,22 +15,22 @@ while True:
         print(" Warning: Blank name entered, skipping...")
         continue
     students.append(name)
-<<<<<<< Updated upstream
-=======
+# <<<<<<< Updated upstream
+# =======
 # Step 3: Show student names
 print("\n--- Student List ---")
 for s in students:
     print(s)
->>>>>>> Stashed changes
-<<<<<<< Updated upstream
-=======
+# >>>>>>> Stashed changes
+# <<<<<<< Updated upstream
+# =======
     # Step 4: Quiz for each student
 for s in students:
     print("\nNow conducting quiz for:", s)
     score = 0
->>>>>>> Stashed changes
-<<<<<<< Updated upstream
-=======
+# >>>>>>> Stashed changes
+# <<<<<<< Updated upstream
+# =======
 # Question 1
     q1 = int(input(f"Q1: What is {unique_value} + 2? "))
     if q1 == unique_value + 2:
@@ -66,8 +68,8 @@ for s in students:
         print("Eligible for Certificate")
     else:
         print(" Not Eligible for Certificate")
->>>>>>> Stashed changes
-=======
+# >>>>>>> Stashed changes
+# =======
  # Step 6: Print stars pattern
     print("\n--- Performance Stars ---")
     if score > 0:
@@ -75,4 +77,4 @@ for s in students:
             print("* " * i)
     else:
         print("(No stars)")
->>>>>>> Stashed changes
+# >>>>>>> Stashed changes
